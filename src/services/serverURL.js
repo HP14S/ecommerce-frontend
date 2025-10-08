@@ -1,0 +1,1 @@
+export const serverURL='https://ecommerce-backend-876l.onrender.com'
